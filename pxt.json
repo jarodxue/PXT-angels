@@ -1,0 +1,19 @@
+{
+  "name": "pxt-angels",
+  "description": "PXT/MakeCode extensions for micro:bit projects",
+  "version": "0.0.1",
+  "license": "MIT",
+  "dependencies": {
+    "core": "*"
+  },
+  "files": [
+    "README.md",
+    "main.ts"
+  ],
+  "supportedTargets": [
+    "microbit"
+  ],
+  "targetVersions": {
+    "target": "1.0.0"
+  }
+}
